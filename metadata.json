@@ -1,0 +1,6 @@
+{
+  "name": "Worms Live Artillery",
+  "description": "A 9:16 TikTok Live interactive 2D destructible-terrain artillery battle game inspired by Worms with host controls and WebSocket chat bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
